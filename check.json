@@ -1,0 +1,11 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "endpointDifference": 0,
+    "slopeDifference": 1,
+    "durationMs": 5
+  }
+}
